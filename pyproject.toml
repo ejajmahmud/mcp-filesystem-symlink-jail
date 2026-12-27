@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-filesystem-symlink-jail"
+version = "0.1.0"
+description = "Enforces workspace path jailing with canonical symlink and ancestor resolution plus ordered allow/deny glob rules"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-filesystem-symlink-jail = "mcp_filesystem_symlink_jail.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_filesystem_symlink_jail*"]
